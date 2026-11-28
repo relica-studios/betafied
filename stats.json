@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T11:51:40.970Z",
+  "updatedAt": "2026-11-28T20:08:33.776Z",
   "downloads": {
     "assetCounts": {
       "5.9/Betafied_5.9.mcaddon": 16,
@@ -77,14 +77,10 @@
       "5.15/Betafied_5.15.mctemplate": 0,
       "5.15.1/Betafied_5.15.1.mcaddon": 97,
       "5.15.1/Betafied_5.15.1.mctemplate": 147,
-      "5.16/Betafied_5.16.mcaddon": 270,
-      "5.16/Betafied_5.16.mctemplate": 457
+      "5.16/Betafied_5.16.mcaddon": 271,
+      "5.16/Betafied_5.16.mctemplate": 460
     },
     "history": [
-      {
-        "at": 1795777037874,
-        "total": 2953
-      },
       {
         "at": 1795809539227,
         "total": 2961
@@ -96,6 +92,10 @@
       {
         "at": 1795866700970,
         "total": 2974
+      },
+      {
+        "at": 1795896513776,
+        "total": 2978
       }
     ]
   },
